@@ -37,10 +37,10 @@ This project uses an interactive dashboard to help decision-makers review sales 
 ## Dashboard Preview
 
 ### Sales by region and category
-![Sales dashboard overview](assets/screenshot_1.png)
+📷 *Screenshot available in the repository files.*
 
 ### Profit by shipping mode
-![Shipping mode analysis](assets/screenshot_2.png)
+📷 *Screenshot available in the repository files.*
 
 ## Author
 
